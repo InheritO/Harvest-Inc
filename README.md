@@ -32,10 +32,13 @@
 
 ## 다운로드
 
+[Releases 페이지](https://github.com/InheritO/Harvest-Inc/releases/latest)에서 최신 버전을 받을 수 있습니다. 
+페이지 아래 **Assets**에서 플랫폼에 맞는 파일을 고르세요.
+
 | 플랫폼 | 파일 |
 |---|---|
-| PC (Windows) | [HarvestInc_Setup.exe](https://github.com/InheritO/Harvest-Inc/releases/latest/download/HarvestInc_Setup.exe) |
-| Android | [HarvestInc.apk](https://github.com/InheritO/Harvest-Inc/releases/latest/download/HarvestInc.apk) |
+| PC (Windows) | `HarvestInc_Setup.exe` |
+| Android | `HarvestInc.apk` |
 
 이전 버전은 [Releases](https://github.com/InheritO/Harvest-Inc/releases)에서 받을 수 있습니다.
 
